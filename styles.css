@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Контейнер */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    display: flex;
+}
+
+/* Сіра смужка */
+.menu-trigger {
+    width: 40px;
+    background: #8c8c8c;
+    color: white;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    text-align: center;
+    cursor: pointer;
+    padding: 10px 0;
+}
+
+/* Саме меню */
+.menu {
+    width: 200px;
+    background: #8c8c8c;
+    transform: translateX(-200px);
+    transition: transform 0.3s ease;
+    padding-top: 40px;
+}
+
+/* Показ меню при наведенні */
+.sidebar:hover .menu {
+    transform: translateX(0);
+}
+
+/* Список */
+.menu ul {
+    list-style: none;
+    padding-left: 30px;
+}
+
+.menu li {
+    color: white;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+/* Жовтий ромб */
+.menu li::before {
+    content: "◆";
+    color: gold;
+    margin-right: 8px;
+}
+.menu li {
+    color: white;
+    margin-bottom: 15px;
+    position: relative;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Hover ефект */
+.menu li:hover {
+    background-color: orange;
+    color: black;
+    padding-left: 20px;
+}
+
+/* Ромб теж міняє колір */
+.menu li:hover::before {
+    color: black;
+}
